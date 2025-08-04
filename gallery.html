@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <title>SEAWA Gallery</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/gallerystyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+ </head>
+
+ <body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+  fetch('assets/elements/navbar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar').innerHTML = data;
+    });
+  let script = document.createElement('script');
+  script.src = 'assets/scripts/hamburger.js';
+  document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<!-- 1 container, 3 columns with photos-->
+<div class="container">
+    <div class="heading">
+        <h3 style="
+    margin-top: 20px;
+    margin-bottom: 40px;">
+    Photo Gallery 
+    
+        </h3>
+    </div>
+
+    <div class="box">
+
+        <div class="dream">
+            <img src="img/Gavin Photos/Animals/horse-3.jpg">
+                <img src="img/Gavin Photos/Events/redcliff-days-1.jpg">
+                    <img src="img/Gavin Photos/Places/cyprus-hills-3.jpg">
+                        <img src="img/Gavin Photos/Events/redcliff-days-2.jpg">
+                            <img src="img/Gavin Photos/Animals/horse-2.jpg">
+                                <img src="img/Gavin Photos/Places/elk-water-3.jpg">
+         </div>
+
+         <div class="dream">
+            <img src="img/Gavin Photos/Medicine Hat Stampede 2025/parade-float-2.jpg">
+                <img src="img/Gavin Photos/Places/cavan-lake-2.jpg">
+                    <img src="img/Gavin Photos/Animals/bunny.jpg">
+                        <img src="img/Gavin Photos/Places/elk-water-8.jpg">
+                            <img src="img/Gavin Photos/Places/elk-water-7.jpg">
+                                <img src="img/Gavin Photos/Places/cavan-lake-1.jpg">
+         </div>
+
+         <div class="dream">
+            <img src="img/Gavin Photos/Places/elk-water-4.jpg">
+                <img src="img/Gavin Photos/Animals/leopard-frog.jpg">
+                    <img src="img/Gavin Photos/Medicine Hat Stampede 2025/mountains.jpg">
+                        <img src="img/Gavin Photos/Medicine Hat Stampede 2025/parade-float-3.jpg">
+                            <img src="img/Gavin Photos/Medicine Hat Stampede 2025/stampede-parade-3.jpg">
+                                <img src="img/Gavin Photos/Medicine Hat Stampede 2025/calgary-tower-construction-3.jpg">
+                                    <img src="img/Gavin Photos/Places/cyprus-hills-2.jpg">
+         </div>
+
+         
+
+    </div>
+
+    <!-- this is code for a BUTTON below the gallery which says "more". uncommeent this code if you wanna use it
+    <div class="btn">
+        <a href="#">More</a>
+    </div>
+    -->
+
+
+
+
+</div>
+
+
+ </body>
+ 
+</html>
+

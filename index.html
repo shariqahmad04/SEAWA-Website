@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+  fetch('assets/elements/navbar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar').innerHTML = data;
+    });
+  let script = document.createElement('script');
+  script.src = 'assets/scripts/hamburger.js';
+  document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<!-- header-main -->
+<header-main class="header-main">
+  <div class="header-main-container">
+    <div class="header-main-left">
+      <h1>South East Alberta Watershed Alliance</h1>
+      <a href="about.html" >About SEAWA</a>
+      <a href="watershed.html">Our Watershed</a>
+      <a href="https://gavgrub.github.io/water-flow/" target="_blank">Interactive Map</a>
+    </div>
+    <div class="header-main-right">
+      <img src="img/watershed.png" alt="Watershed Map">
+    </div>
+  </div>
+</header-main>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+    <h2>Land Acknowledgement</h2>
+    <p>SEAWA acknowledges that we are located in Southern Alberta along the South Saskatchewan River, on the traditional territories  of many Indigenous Nations. These include the Blackfoot Confederacy (comprising the Siksika, Piikani, and Kainai First Nations), the Tsuut'ina Nation, the Stoney Nakoda (including the Chiniki, Bearspaw, and Goodstoney First Nations), as well as the Cree (Nêhiyaw), Saulteaux (Nahkawininiwak), and the Dakota, Nakota, and Lakota peoples.</p>
+    <p>We are deeply grateful to the traditional caretakers of this land and water, and we honour the relationships Indigenous peoples have with the land and waterways of Southern Alberta.</p>
+</div>
+
+<div class="wave-divider"></div>
+
+<div class="text-box">
+    <div class="grid-box">
+        <div class="text-content">
+            <h2>Mission</h2>
+            <p>SEAWA brings together diverse partners to...</p>
+            <ul>
+                <li>Educate the public</li>
+                <li>Support knowledge development</li>
+                <li>Facilitate the implementation of management plans</li>
+            </ul>
+            <p>...for the sustainable use of the South Saskatchewan River Sub-Basin, and Pakowki Lake Watershed.</p>
+        </div>
+
+        <div class="image-content grid-image-1">
+            <img src="img/elk-water-4.jpg" alt="Elk Water" class="blue-border">
+        </div>
+
+        <div class="image-content grid-image-2">
+            <img src="img/south-saskatchewan-river-1.jpg" alt="South Saskatchewan River" class="green-border">
+        </div>
+
+        <div class="text-content">
+            <h2>Vision</h2>
+            <p>SEAWA aspires to promote water stewardship through...</p>
+            <ul>
+                <li>Welcoming diverse perspectives</li>
+                <li>Promoting integraded watershed planning</li>
+                <li>Fostering education</li>
+            </ul>
+            <p>...to lead the way in promoting science and conservation management for the future of the SEAWA region.</p>
+        </div>
+    </div>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+  <h2>Riparian Restoration</h2>
+  <p>This video highlights how SEAWA is dedicated to restoring riparian areas in Southern Alberta. It showcases their efforts to rehabilitate river and stream ecosystems, improve water quality, and support wildlife habitat through community partnerships and sustainable practices.</p>
+  
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/MThi0iXCJhI"
+      title="SEAWA Watershed - Prairie Shores - Riparian Restoration in the SEAWA Watershed"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+<div class="state-of-the-watershed">
+    <div class="border">
+        <p>The cumulative report on the health of South East Albertan waters has arrived.<p></p>
+    </div>
+    <a href="docs/lib/state-of-the-watershed-2011-summary.pdf" target="_blank">The State of the Watershed Report</a>
+</div>
+
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

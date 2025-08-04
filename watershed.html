@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA - Watershed Overview</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/staff.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+    fetch('assets/elements/navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar').innerHTML = data;
+        });
+    let script = document.createElement('script');
+    script.src = 'assets/scripts/hamburger.js';
+    document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<div class="header">
+    <h1>Watershed Overview</h1>
+        <div class="header-links">
+        <div><a href="watershed.html">Watershed Overview</a></div>
+        <div><a href="ssr.html">South Saskatchewan River</a></div>
+        <div><a href="pl.html">Pakowki Lake</a></div>
+    </div>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+    <h2>What is a Watershed?</h2>
+    <p>A watershed is an area of land where rainfall and snowmelt drain into a common water body like a river, lake, or wetland. Water flows downhill through streams and rivulets, eventually reaching larger bodies of water. Smaller watersheds can combine to form larger basins, also called catchments or hydrologic units.</p>
+    <p>Watersheds are defined by topography, with higher elevations separating different drainage areas. For example, the Rocky Mountains divide the Pacific and Atlantic watersheds in North America.</p>
+    <p>Some watersheds, called endorheic basins (like Pakowki Lake), retain water without outflows to other basins.</p>
+</div>
+
+<div class="wave-divider"></div>
+
+<div class="text-box">
+    <h2>Importance</h2>
+    <p>Watersheds are vital for sustaining clean water, healthy ecosystems, and resilient communities. They collect and channel rainfall and snowmelt, supporting drinking water supplies, agriculture, and wildlife habitats. Watersheds also help filter pollutants, recharge groundwater, and reduce the risk of floods and droughts.</p>
+    <p>Important things to remember about watersheds:</p>
+    <ul>
+        <li>What we do on the land affects water quality for all communities living downstream.</li>
+        <li>Groundwater and surface water are closely connected; what impacts one often affects the other.</li>
+    </ul>
+    <p>By protecting watersheds, we protect the land, water, and life that depend on them, including ourselves.</p>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+    <div class="grid-box">
+        <div>
+            <h2>SEAWA's Watersheds</h2>
+            <p>The SEAWA region includes two neighboring but separate watersheds:</p>
+            <ul>
+                <li>South Saskatchewan River Sub-Basin (Alberta): A major flowing river system.</li>
+                <li>Pakowki Lake: A closed basin with no natural outflow.</li>
+            </ul>
+        </div>
+        <div class="image-content">
+            <img src="img/full-watershed.png" alt="SSRSB and PLB">
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

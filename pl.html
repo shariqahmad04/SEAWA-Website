@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA - Pakowki Lake</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/staff.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+    fetch('assets/elements/navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar').innerHTML = data;
+        });
+    let script = document.createElement('script');
+    script.src = 'assets/scripts/hamburger.js';
+    document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<div class="header">
+    <h1>Pakowki Lake</h1>
+        <div class="header-links">
+        <div><a href="watershed.html">Watershed Overview</a></div>
+        <div><a href="ssr.html">South Saskatchewan River</a></div>
+        <div><a href="pl.html">Pakowki Lake</a></div>
+    </div>
+</div>
+
+<!-- Fun Facts -->
+<div class="wave-divider flip"></div>
+<div class="text-box light-blue">
+    <h2>Fast Facts</h2>
+    <div class="grid-box">
+        <div>
+            <h3>Surface Area</h3>
+            <p><b>5164km<sup>2</sup></b> (1994 sq mi)</p>
+        </div>
+        <div>
+            <h3>Size of Lake</h3>
+            <p><b>123km<sup>2</sup></b> (47 sq mi)</p>
+        </div>
+    </div>
+    <div class="image-content">
+        <img src="img/pl.png">
+    </div>
+</div>
+
+<!-- Actual Information-->
+<div class="wave-divider"></div>
+<div class="text-box">
+    <p>The Pakowki Lake sub-watershed is located in southeastern Alberta, extending from Raymond to Manyberries. It is part of the South Saskatchewan River Basin but functions as a closed (endorheic) basin, where water does not drain to the ocean but instead evaporates or infiltrates into the ground.</p>
+    <p>"Pakowki" likely comes from a Blackfoot word meaning "bad water", referring to the lake's salty, stagnant conditions.</p>
+    <p>The area supports ranching, farming, irrigation, and oil & gas, with small towns scattered throughout.</p>
+    <h3>Key Features</h3>
+    <ul>
+        <li>Pakowki Lake: Southern Alberta's largest lake by area, though it's shallow and often dries up.</li>
+        <li>Etzikom Coulee: A deep glacial channel that drains much of the watershed into Pakowki Lake.</li>
+        <li>Other Water Bodies: Includes Milk River Ridge Reservoir, Stirling Lake (Michelson Marsh), and the Tyrell-Rush Wetland Complex-important for birds and drought resilience.</li>
+    </ul>
+</div>
+
+<!-- Resources -->
+<div class="wave-divider flip"></div>
+<div class="text-box light-blue">
+    <h2>Resources</h2>
+    <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Pakowki_Lake" target="_blank">Wikipedia</a></li>
+    </ul>
+</div>
+
+<!-- Footer -->
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

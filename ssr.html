@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA - South Saskatchewan River</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/staff.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+    fetch('assets/elements/navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar').innerHTML = data;
+        });
+    let script = document.createElement('script');
+    script.src = 'assets/scripts/hamburger.js';
+    document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<div class="header">
+    <h1>South Saskatchewan River</h1>
+        <div class="header-links">
+        <div><a href="watershed.html">Watershed Overview</a></div>
+        <div><a href="ssr.html">South Saskatchewan River</a></div>
+        <div><a href="pl.html">Pakowki Lake</a></div>
+    </div>
+</div>
+
+<!-- Fun Facts -->
+<div class="wave-divider flip"></div>
+<div class="text-box light-blue">
+    <h2>Fast Facts</h2>
+    <div class="grid-box">
+        <div class="grid-box">
+            <div>
+                <h3>Surface Area (Alberta)</h3>
+                <p><b>14765km<sup>2</sup></b> (5700 sq mi)</p>
+            </div>
+            <div>
+                <h3>Average Discharge</h3>
+                <p><b>280m<sup>3</sup>/s</b> (9900 cu ft/s)</p>
+            </div>
+            <div>
+                <h3>Length</h3>
+                <p><b>1392km</b> (865 mi)</p>
+            </div>
+            <div>
+                <h3>Number of Tributaries</h3>
+                <p><b>14</b></p>
+            </div>
+            <div>
+                <h3>Number of Islands</h3>
+                <p><b>15</b></p>
+            </div>
+            <div>
+                <h3>Largest City</h3>
+                <p><b>Saskatoon</b></p>
+            </div>
+        </div>
+        <div class="image-content">
+            <img src="img/ssrsb.png">
+        </div>
+
+    </div>
+</div>
+
+<!-- Actual Information-->
+<div class="wave-divider"></div>
+<div class="text-box">
+    <p>The South Saskatchewan River Sub-Basin is a major watershed in southern Alberta, formed by the confluence of the Bow and Oldman Rivers near Grassy Lake. It continues eastward and is later joined by the Red Deer River.</p>
+    <p>At the River Forks in Saskatchewan, the South and North Saskatchewan Rivers merge to form the Saskatchewan River, which eventually flows into Lake Winnipeg and drains into Hudson Bay via the Nelson River.</p>
+    <p>This sub-basin supports a wide range of land uses including agriculture, urban development, industry, and recreation. It is vital to the region’s water supply and ecological health.</p>
+    <h3>Key Features</h3>
+    <ul>
+        <li>Bow River: Originates in the Rockies and flows through Calgary.</li>
+        <li>Oldman River: Flows from the Rockies near the Crowsnest Pass, joining the Bow River near Grassy Lake.</li>
+        <li>Red Deer River: Joins the South Saskatchewan downstream, increasing its flow volume.</li>
+        <li>Confluence Point: South Saskatchewan becomes part of the larger Saskatchewan River system at River Forks.</li>
+    </ul>
+</div>
+
+<!-- Resources -->
+<div class="wave-divider flip"></div>
+<div class="text-box light-blue">
+    <h2>Resources</h2>
+    <ul>
+        <li><a href="https://en.wikipedia.org/wiki/South_Saskatchewan_River" target="_blank">Wikipedia</a></li>
+    </ul>
+</div>
+
+<!-- Footer -->
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

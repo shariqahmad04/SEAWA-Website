@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA - Partners</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/staff.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+    fetch('assets/elements/navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar').innerHTML = data;
+        });
+    let script = document.createElement('script');
+    script.src = 'assets/scripts/hamburger.js';
+    document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<div class="header">
+    <h1>Partners</h1>
+    <div class="header-links">
+        <div><a href="about.html">About</a></div>
+        <div><a href="staff.html">Staff</a></div>
+        <div><a href="board.html">Board</a></div>
+        <div><a href="partners.html">Partners</a></div>
+    </div>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+  <h2>Our supporters:</h2>
+  <ul>
+    <li><a href="https://www.alberta.ca/agriculture-and-irrigation.aspx" target="_blank">Agriculture and Irrigation</a></li>
+    <li><a href="https://www.alberta.ca/environment-and-protected-areas.aspx" target="_blank">Environment and Protected Areas</a></li>
+    <li><a href="https://www.ab-conservation.com/" target="_blank">Alberta Conservation Association</a></li>
+    <li><a href="https://www.albertairrigation.ca/" target="_blank">Alberta Irrigation Districts Association</a></li>
+    <li><a href="https://www.medicinehat.ca/" target="_blank">City of Medicine Hat</a></li>
+    <li><a href="https://www.40mile.ca/" target="_blank">County of Forty Mile</a></li>
+    <li><a href="https://www.warnercounty.ca/" target="_blank">County of Warner</a></li>
+    <li><a href="https://cowsandfish.org/" target="_blank">Cows and Fish</a></li>
+    <li><a href="https://www.cypress.ab.ca/" target="_blank">Cypress County</a></li>
+    <li><a href="https://www.canada.ca/en.html" target="_blank">Government of Canada</a></li>
+    <li><a href="https://grasslands-naturalists.org/" target="_blank">Grasslands Naturalists</a></li>
+    <li><a href="https://www.mhc.ab.ca/" target="_blank">Medicine Hat College</a></li>
+    <li><a href="https://www.praxis.ca/" target="_blank">Praxis Society</a></li>
+    <li><a href="https://www.smrid.com/" target="_blank">St. Mary River Irrigation District</a></li>
+    <li><a href="https://redcliff.ca/" target="_blank">Town of Redcliff</a></li>
+    <li><a href="https://www.unac.org/" target="_blank">United Nations Association in Canada</a></li>
+    <li><a href="https://www.methanex.com/" target="_blank">Methanex</a></li>
+    <li><a href="https://www.natureline.info/" target="_blank">MH Interpretive Program</a></li>
+    <li>Bruce Sederberg</li>
+    <li>Don Krauss</li>
+    <li>Dave Yeast</li>
+    <li>Cathy Linowski</li>
+    <li>David Gue</li>
+    <li>McKinley Hereford Farm</li>
+    <li>Sage Valley Ranch</li>
+    <li>Get Growing Organic Farm</li>
+    <li>Arcade Plaza, Medicine Hat</li>
+    <li>Rob & Terry Lawson</li>
+    <li>Paula Dumonceaux</li>
+    <li><a href="https://www.aref.ab.ca/" target="_blank">Alberta Real Estate Foundation</a></li>
+    <li><a href="https://www.cfindustries.com/" target="_blank">CF Industries</a></li>
+    <li><a href="https://cfsea.ca/" target="_blank">Community Foundation of Southeastern Alberta</a></li>
+    <li><a href="https://www.plainsmidstream.com/" target="_blank">Plains Midstream Canada</a></li>
+    <li>Dr. Roy Wilson Learning Centre, Medicine Hat - Grade 5 Class</li>
+    <li>Individual supporters & volunteers</li>
+  </ul>
+</div>
+
+
+<!-- Footer -->
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

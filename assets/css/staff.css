@@ -1,0 +1,39 @@
+.staff-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.staff-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.staff-member {
+  width: 250px;
+  padding: 1.5rem;
+  border-radius: 36px;
+  background-color: white !important;
+}
+
+.staff-member img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.staff-member h3 {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 1.25rem;
+}
+
+.staff-member .title {
+  font-weight: bold;
+  color: black;
+  margin-bottom: 0.5rem;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA - About</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+  fetch('assets/elements/navbar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar').innerHTML = data;
+    });
+  let script = document.createElement('script');
+  script.src = 'assets/scripts/hamburger.js';
+  document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<div class="header">
+  <h1>About</h1>
+  <div class="header-links">
+    <div><a href="about.html">About</a></div>
+    <div><a href="staff.html">Staff</a></div>
+    <div><a href="board.html">Board</a></div>
+    <div><a href="partners.html">Partners</a></div>
+  </div>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+  <h2>Who We Are</h2>
+  <p>The South East Alberta Watershed Alliance (SEAWA) is one of the eleven <a href="https://www.alberta.ca/watershed-planning-and-advisory-councils" target="_blank">Watershed Planning and Advisory Councils (WPACs)</a> in Alberta. SEAWA is a multi-stakeholder, volunteer-based, not-for-profit society, incorporated in 2008 and designated as a WPAC by the Government of Alberta in 2010.</p>
+  <p>The Government of Alberta, through Alberta Environment and Parks (AEP), partners with WPACs to help achieve the three goals of the provincial policy, <a href="https://www.alberta.ca/water-for-life-strategy" target="_blank">Water for Life Strategy</a> - Alberta's strategy for water sustainability.</p>
+  <p>Our three goals are:</p>
+  <ul>
+    <li>Healthy aquatic ecosystems;</li>
+    <li>Reliable, quality water supplies for a sustainable economy; and</li>
+    <li>Safe, secure drinking water.</li>
+  </ul>
+</div>
+
+<div class="wave-divider"></div>
+
+<div class="text-box">
+  <h2>What We Do</h2>
+  <p>SEAWA leads collaborative watershed management and planning in the South Saskatchewan River Sub-Basin of Alberta. We engage diverse stakeholders, including municipalities, Indigenous communities, industries, and residents, to protect and enhance watershed health through science-based research, education, and on-the-ground projects.</p>
+  <p>Our work includes:</p>
+  <ul>
+    <li>Public education;</li>
+    <li>Planning and policy; and</li>
+    <li>Promote relevant research.</li>
+  </ul>
+  <p>Through education programs, citizen science, and partnerships, we build local capacity to care for the land and water. By integrating traditional knowledge and modern science, SEAWA ensures that future generations can enjoy healthy watersheds and thriving ecosystems.</p>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+  <h2>2023 - 2026 Strategic Goals</h2>
+  <ul>
+    <li>Goal 1: Enhance Organizational Capacity</li>
+    <li>Goal 2: Build and Enhance Relationships</li>
+    <li>Goal 3: Develop Water and Watershed Management Plans</li>
+    <li>Goal 4: Develop Local Watershed Knowledge and Educate the Public and Watershed Stakeholders</li>
+  </ul>
+</div>
+
+<!-- Footer -->
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

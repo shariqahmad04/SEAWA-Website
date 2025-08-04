@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA - Board</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/staff.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+    fetch('assets/elements/navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar').innerHTML = data;
+        });
+    let script = document.createElement('script');
+    script.src = 'assets/scripts/hamburger.js';
+    document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<div class="header">
+    <h1>Board</h1>
+    <div class="header-links">
+        <div><a href="about.html">About</a></div>
+        <div><a href="staff.html">Staff</a></div>
+        <div><a href="board.html">Board</a></div>
+        <div><a href="partners.html">Partners</a></div>
+    </div>
+</div>
+
+<div class="text-box">
+    <h2>Directors</h2>
+    <div class="staff-section">
+        <div class="staff-list">
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="Amber Zary">
+                <h3>Amber Zary</h3>
+                <p class="title">Provincial Government (Chair)</p>
+            </div>
+            <div class="staff-member green-border">
+                <img src="img/headshot.jpeg" alt="Ron Linowski">
+                <h3>Ron Linowski</h3>
+                <p class="title">Outdoor Recration & Eco-tourism (Secretary)</p>
+            </div>
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="Chris Howells">
+                <h3>Chris Howells</h3>
+                <p class="title">Member-at-Large (Treasurer)</p>
+            </div>
+            <div class="staff-member green-border">
+                <img src="img/headshot.jpeg" alt="Eowyn Campbell">
+                <h3>Eowyn Campbell</h3>
+                <p class="title">Member-at-Large</p>
+            </div>
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="Catherine Linowski">
+                <h3>Catherine Linowski</h3>
+                <p class="title">Environmental non-profit organization</p>
+            </div>
+            <div class="staff-member green-border">
+                <img src="img/headshot.jpeg" alt="Corey Fenske">
+                <h3>Corey Fenske</h3>
+                <p class="title">2nd Government of Alberta seat</p>
+            </div>
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="Paul Fontaine">
+                <h3>Paul Fontaine</h3>
+                <p class="title">Licensee - Irrigators</p>
+            </div>
+            <div class="staff-member green-border">
+                <img src="img/headshot.jpeg" alt="Paul Von Heune">
+                <h3>Paul Von Heune</h3>
+                <p class="title">Non-irrigator - Licensee</p>
+            </div>
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="Stuart Murray">
+                <h3>Stuart Murray</h3>
+                <p class="title">Agriculture</p>
+            </div>
+            <div class="staff-member green-border">
+                <img src="img/headshot.jpeg" alt="Larry Leipert">
+                <h3>Larry Leipert</h3>
+                <p class="title">Municipal Government - Urban</p>
+            </div>
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="Amy Moores">
+                <h3>Amy Moores</h3>
+                <p class="title">Federal Government</p>
+            </div>
+            <div class="staff-member green-border">
+                <img src="img/headshot.jpeg" alt="Audrey Goodwin">
+                <h3>Audrey Goodwin</h3>
+                <p class="title">Provincial Government (Alternate)</p>
+            </div>
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="Allison Campbell">
+                <h3>Allison Campbell</h3>
+                <p class="title">Educational institution</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+    <h2>Committee Chairs</h2>
+    <div class="staff-section">
+        <div class="staff-list">
+            <div class="staff-member blue-border">
+                <img src="img/headshot.jpeg" alt="None">
+                <h3>None (Open)</h3>
+                <p class="title">Technical Committee</p>
+            </div>
+            <div class="staff-member green-border">
+                <img src="img/headshot.jpeg" alt="Amber Zary">
+                <h3>Amber Zary</h3>
+                <p class="title">Policy Committee</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

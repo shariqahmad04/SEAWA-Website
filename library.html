@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SEAWA - Library</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/swirl.png">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div id="navbar"></div>
+<script>
+  fetch('assets/elements/navbar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar').innerHTML = data;
+    });
+  let script = document.createElement('script');
+  script.src = 'assets/scripts/hamburger.js';
+  document.body.appendChild(script);
+</script>
+
+<div class="divider"></div>
+
+<div class="header">
+  <h1>Library</h1>
+</div>
+
+<div class="wave-divider flip"></div>
+
+<div class="text-box light-blue">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search documents by name"
+        aria-label="Search documents"
+    />
+
+    <ul id="libraryList">
+        <li><a href="docs/lib/aerial-assessment-of-riparian-areas-in-the-seven-persons-creek-watershed.pdf" target="_blank" rel="noopener noreferrer">Aerial assessment of riparian areas in the Seven Persons Creek watershed</a></li>
+        <li><a href="docs/lib/annual-report-2017-2018.pdf" target="_blank" rel="noopener noreferrer">Annual report 2017-2018</a></li>
+        <li><a href="docs/lib/annual-report-2018-2019.pdf" target="_blank" rel="noopener noreferrer">Annual report 2018-2019</a></li>
+        <li><a href="docs/lib/annual-report-2019-2020.pdf" target="_blank" rel="noopener noreferrer">Annual report 2019-2020</a></li>
+        <li><a href="docs/lib/annual-report-2020-2021.pdf" target="_blank" rel="noopener noreferrer">Annual report 2020-2021</a></li>
+        <li><a href="docs/lib/annual-report-2021-2022.pdf" target="_blank" rel="noopener noreferrer">Annual report 2021-2022</a></li>
+        <li><a href="docs/lib/annual-report-2022-2023.pdf" target="_blank" rel="noopener noreferrer">Annual report 2022-2023</a></li>
+        <li><a href="docs/lib/characterization-of-the-drinking-water-source-area-for-the-city-of-medicine-hat-and-the-town-of-redcliff.pdf" target="_blank" rel="noopener noreferrer">Characterization of the drinking water source area for the City of Medicine Hat and the Town of Redcliff</a></li>
+        <li><a href="docs/lib/effect-of-mowing-on-the-growth-of-leafy-spurge.pdf" target="_blank" rel="noopener noreferrer">Effect of mowing on the growth of leafy spurge</a></li>
+        <li><a href="docs/lib/effectiveness-of-methods-to-control-russian-olive-tree-saplings.pdf" target="_blank" rel="noopener noreferrer">Effectiveness of methods to control Russian olive tree saplings</a></li>
+        <li><a href="docs/lib/geography-of-the-south-saskatchewan-river-basin.pdf" target="_blank" rel="noopener noreferrer">Geography of the South Saskatchewan River Basin</a></li>
+        <li><a href="docs/lib/leafy-spurge-control-in-riparian-area-without-the-use-of-chemicals.pdf" target="_blank" rel="noopener noreferrer">Leafy spurge control in riparian area without the use of chemicals</a></li>
+        <li><a href="docs/lib/non-chemical-control-of-russian-olive-trees.pdf" target="_blank" rel="noopener noreferrer">Non-chemical control of Russian olive trees</a></li>
+        <li><a href="docs/lib/pamphlet.pdf" target="_blank" rel="noopener noreferrer">Pamphlet</a></li>
+        <li><a href="docs/lib/prairie-water-workshop_workshop-slides.pdf" target="_blank" rel="noopener noreferrer">Prairie water workshop - workshop slides</a></li>
+        <li><a href="docs/lib/prairie-water-workshop_workshop-summary.pdf" target="_blank" rel="noopener noreferrer">Prairie water workshop - workshop summary</a></li>
+        <li><a href="docs/lib/recognizing-riparian-ecological-services.pdf" target="_blank" rel="noopener noreferrer">Recognizing riparian ecological services</a></li>
+        <li><a href="docs/lib/recreational-fishing-in-the-seawa-watershed-2022.pdf" target="_blank" rel="noopener noreferrer">Recreational fishing in the SEAWA watershed 2022</a></li>
+        <li><a href="docs/lib/review-of-water-monitoring-in-the-seawa-watershed.pdf" target="_blank" rel="noopener noreferrer">Review of water monitoring in the SEAWA watershed</a></li>
+        <li><a href="docs/lib/riparian-areas-and-riparian-plants-in-seven-persons-creek-watershed.pdf" target="_blank" rel="noopener noreferrer">Riparian areas and riparian plants in Seven Persons Creek watershed</a></li>
+        <li><a href="docs/lib/riparian-cottonwoods-beavers-and-deer-2022.pdf" target="_blank" rel="noopener noreferrer">Riparian cottonwoods, beavers and deer 2022</a></li>
+        <li><a href="docs/lib/riparian-health-assessment-2015-2016.pdf" target="_blank" rel="noopener noreferrer">Riparian health assessment 2015-2016</a></li>
+        <li><a href="docs/lib/russian-olive-a-locally-invasive-tree.pdf" target="_blank" rel="noopener noreferrer">Russian olive: a locally invasive tree</a></li>
+        <li><a href="docs/lib/seawas-ecological-riparian-restoration-projects-local-knowledge-development-and-community-engagement.pdf" target="_blank" rel="noopener noreferrer">SEAWA's ecological riparian restoration projects, local knowledge development and community engagement</a></li>
+        <li><a href="docs/lib/species-at-risk-in-south-east-alberta.pdf" target="_blank" rel="noopener noreferrer">Species at risk in south east Alberta</a></li>
+        <li><a href="docs/lib/state-of-the-watershed-2011-summary.pdf" target="_blank" rel="noopener noreferrer">State of the watershed 2011 summary</a></li>
+        <li><a href="docs/lib/state-of-the-watershed-2011.pdf" target="_blank" rel="noopener noreferrer">State of the watershed 2011</a></li>
+        <li><a href="docs/lib/understanding-water-quality-in-the-seawa-watershed-2023.pdf" target="_blank" rel="noopener noreferrer">Understanding water quality in the SEAWA watershed 2023</a></li>
+        <li><a href="docs/lib/water-quality-of-seven-persons-creek-at-two-riparian-restoration-sites.pdf" target="_blank" rel="noopener noreferrer">Water quality of Seven Persons Creek at two riparian restoration sites</a></li>
+        <li><a href="docs/lib/water-storage-opportunities-in-the-south-saskatchewan-river-basin-in-alberta.pdf" target="_blank" rel="noopener noreferrer">Water storage opportunities in the South Saskatchewan River Basin in Alberta</a></li>
+    </ul>
+</div>
+
+<!-- Makes the search bar work -->
+<script src="assets/scripts/library.js"></script>
+
+<!-- Footer -->
+<div id="footer"></div>
+<script>
+  fetch('assets/elements/footer.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>
